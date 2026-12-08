@@ -40,7 +40,7 @@ export default function Hero(){
         <div className="flex flex-col justify-center items-center min-h-screen" id="home">
             <div className="">
                 
-                        <img src={herobackground} className="lg:w-700 lg:h-150 w-300 h-145 object-cover" alt="" />
+                        <img src={herobackground} className="lg:w-full lg:h-full w-300 h-145 object-cover" alt="" />
 
             </div>
 
