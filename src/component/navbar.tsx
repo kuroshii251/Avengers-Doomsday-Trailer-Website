@@ -10,11 +10,10 @@ export default function Navbar(){
                 </div>
 
                 <div className="space-x-5">
-                    <a href="#home" className="text-white font-semibold">Home</a>
-                    <a href="#about" className=" text-white font-semibold">About</a>
-                    <a href="#trailer" className=" text-white font-semibold">Trailer</a>
-                    <a href="#characterrs" className="text-white font-semibold">Characters</a>
-                    <a href="#news" className="font-semibold text-white">News</a>
+                    <a href="#home" className="text-white font-semibold hover:text-red-500">Homepage</a>
+                    <a href="#about" className=" text-white font-semibold hover:text-red-500">About Movie</a>
+                    <a href="#trailer" className=" text-white font-semibold hover:text-red-500">Film Trailer</a>
+                    <a href="#news" className="font-semibold text-white hover:text-red-500">News</a>
                 </div>
 
             </div>

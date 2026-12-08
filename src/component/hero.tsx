@@ -34,7 +34,7 @@ export default function Hero(){
 
     return (    
         <>
-        <div className="flex flex-col justify-center items-center min-h-screen">
+        <div className="flex flex-col justify-center items-center min-h-screen" id="homepage">
             <div className="background-hero">
                         <img src={herobackground} alt="" />
 

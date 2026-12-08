@@ -1,0 +1,77 @@
+import { useEffect, useState } from "react"
+import axios from "axios";
+
+
+export default function News(){
+    const [data, setData] = useState([]);
+    const API_KEY = import.meta.env.VITE_API_KEY;
+   
+    useEffect(() => {
+        const getData = async () => {
+            try {
+                const res = await axios.get("https://api.worldnewsapi.com/search-news?text=Avengers:Doomsday&language=en&offset=5&number=3", {
+                    headers: {
+                        "x-api-key": API_KEY
+                    },
+        });
+                setData(res.data.news);
+                console.log(res.data.news);
+            } catch(err){
+                console.error(err);
+            }
+        }
+        getData();
+    }, []);
+    return (
+        <>
+
+        <div className="flex flex-col items-center justify-center bg-black min-h-screen pt-20"  id="news">
+            <h1 className="text-5xl font-bold text-white text-center">Latest News</h1>
+            <div className="grid grid-cols-2 pt-10 p-5 space-x-3">
+                {data.slice(0,1).map((item) => (
+  <>
+   <div className="bg-white w-200 h-100 rounded-xl" key={item.id}>
+                    <img src={item.image} className="w-full h-full object-cover rounded-lg " alt="" />
+                </div>
+                <a href={item.url} className="absolute translate-y-50  w-150 h-40 p-4">
+                    <h1 className="font-semibold text-white text-lg">{item.author}</h1>
+                    <h1 className="text-white font-semibold text-2xl w-130">{item.title}</h1>
+                    <p className="text-white line-clamp-3">{item.text}</p>
+
+                </a>
+  </>
+
+                ))}
+             
+               
+
+                <div className="flex justify-end">
+                    <div className="space-y-5">
+                        {data.map((items) => (
+   <div className="p-3 w-100 bg-zinc-950 rounded-lg" key={items.id}>
+                            <div className="flex justify-between items-center">
+                            <h1 className=" font-semibold text-xs text-gray-500">{items.author}</h1>
+                            <h1 className=" font-semibold text-xs text-gray-500">{items.publish_date}</h1>
+
+                            </div>
+                            <div className="flex gap-3  pt-5">
+                                <img src={items.image} className="w-20 h-20 object-cover" alt="" />
+                                <a href={items.url} className="text-white font-semibold text-sm hover:text-red-500">{items.title}t</a>
+                            </div>
+
+                        </div>
+                        ))}
+                     
+
+                        
+                    </div>
+
+                </div>
+             
+            </div>
+        </div>
+        </>
+    )
+}
+
+

@@ -3,7 +3,7 @@ import photo from "../assets/about.jpg"
 export default function About(){
     return (
         <>
-        <div className="flex flex-col justify-center bg-black min-h-screen items-center space-y-20 pt-20 pb-20">
+        <div className="flex flex-col justify-center bg-black min-h-screen items-center space-y-20 pt-20 pb-20" id="about">
               <h1 className="text-white font-bold text-5xl">About This Movie</h1>
 
             <div className="">
@@ -15,6 +15,7 @@ export default function About(){
 
                     <div className="">
                         <div className="">
+                            <p className="text-gray-500 text-lg font-semibold">Story</p>
                             <p className="text-white text-md">
 Doomsday tells the story of a major threat that disrupts the balance of the multiverse—a collection of various universes. Superheroes, who previously led their own separate lives and pursued their own individual adventures, must now unite to confront a crisis that threatens the very existence of their worlds.
                             </p>
