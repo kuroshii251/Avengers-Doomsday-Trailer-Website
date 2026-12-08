@@ -31,6 +31,7 @@ export default function Footer(){
 
                         </div>
                         </div>
+                        <p className="text-white font-semibold text-center">Avangers Doomsday Fanpage Made by Kuro </p>
                       
 
                     </div>

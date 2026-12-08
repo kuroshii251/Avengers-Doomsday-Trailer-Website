@@ -7,7 +7,7 @@ export default function About(){
               <h1 className="text-white font-bold text-5xl">About This Movie</h1>
 
             <div className="">
-                <div className="grid grid-cols-2 p-5 place-items-center items-center">
+                <div className="grid lg:grid-cols-2 grid-cols-1 p-5 place-items-center items-center">
                     <div className="">
                         <img src={photo} className="w-100" alt="" />
 
