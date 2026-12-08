@@ -9,7 +9,7 @@ export default function Hero(){
 
     const handleCountdown = () => {
         let currentTime = new Date();
-        let nextTime = new Date("2026-12-16");
+        let nextTime = new Date("2026-12-18");
 
         let minuscountdown = Number(nextTime) - Number(currentTime);
 
@@ -49,14 +49,14 @@ export default function Hero(){
          <img src={logo} className="lg:w-80 w-60 mx-auto" alt="" />
                               <p className="text-white text-md font-semibold lg:w-170 w-110 text-center">Disclaimer: This's a fanpage for introducing Avengers Doomsday and this's a fan based project, and also not affiliated with Marvel Studios, The Walt Disney Company, or Kevin Feige</p>
 
-            <h1 className="text-center font-bold lg:text-3xl text-2xl science-gothic text-white">December, 16 2026</h1>
+            <h1 className="text-center font-bold lg:text-3xl text-2xl science-gothic text-white">December, 18 2026</h1>
             
-                <div className="bg-red-800 p-4 w-80 mx-auto flex justify-center rounded-lg">
+                <div className="bg-red-800 p-4 w-90 mx-auto flex justify-center rounded-lg">
                                 {timeCountdown  ? (
 
                 <h1 className="text-white science-gothic text-4xl font-bold">{timeCountdown}</h1>
-                      ): (
-                          <a href="https://m.21cineplex.com/id/movies/26ADOY" className="text-white science-gothic lg:text-4xl text-2xl font-bold">Watch Now!</a>
+                      ) : (
+                          <a href="https://www.imdb.com/title/tt21357150/" className="text-white science-gothic lg:text-4xl text-2xl font-bold">Watch Now!</a>
                       )}
                       
 
