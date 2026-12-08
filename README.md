@@ -33,7 +33,7 @@ avangersdoomsdayfanpage
 # Installation and Running
 Clone this repository by using
 ```
-https://github.com/kuroshii251/Avengers-Doomsday-Fanpage
+https://github.com/kuroshii251/trailerwebsite
 ```
 
 ```
