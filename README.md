@@ -4,6 +4,7 @@
 
 
 This is Avengers Doomsday Fanpage, I build this website is for introducing a new movie from Avengers. I created this website using React JS
+I'm using AI just for debugging the code
 
 # Project Structure
 ```
