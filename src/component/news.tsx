@@ -9,7 +9,7 @@ export default function News(){
     useEffect(() => {
         const getData = async () => {
             try {
-                const res = await axios.get("https://api.worldnewsapi.com/search-news?text=Avengers:Doomsday&language=en&offset=7&number=3", {
+                const res = await axios.get("https://api.worldnewsapi.com/search-news?text=Avengers:Doomsday&language=en&offset=8&number=3", {
                     headers: {
                         "x-api-key": API_KEY
                     },
