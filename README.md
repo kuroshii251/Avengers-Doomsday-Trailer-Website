@@ -1,4 +1,4 @@
-# Avangers Doomsday Fanpage
+# Avengers Doomsday Fanpage
 
 <img width="1918" height="885" alt="image" src="https://github.com/user-attachments/assets/36bba430-97de-4471-a9c8-c64aca349ae9" />
 
