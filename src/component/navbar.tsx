@@ -15,7 +15,7 @@ export default function Navbar(){
                         <i className="fa-solid fa-bars text-white text-2xl"></i></button>
                 </div>
 
-                <div className={`${navbar ? "block": "hidden"} w-full  lg:flex lg:items-center lg:w-auto gap-3 lg:mt-0 mt-5 lg:space-y-0 space-y-5`}>
+                <div className={`${navbar ? "block": "hidden"} w-full  lg:flex lg:items-center lg:w-auto gap-3 lg:mt-0 mt-5 lg:space-y-0    space-y-5`}>
                     <div className="">
                     <a href="#home" className="text-white font-semibold hover:text-red-500">Homepage</a>
 

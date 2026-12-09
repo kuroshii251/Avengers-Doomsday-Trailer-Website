@@ -4,7 +4,7 @@ export default function About(){
     return (
         <>
         <div className="flex flex-col justify-center bg-black min-h-screen items-center space-y-20 pt-20 pb-20" id="about">
-              <h1 className="text-white font-bold text-5xl">About This Movie</h1>
+              <h1 className="text-white font-bold text-5xl text-center">About This Movie</h1>
 
             <div className="">
                 <div className="grid lg:grid-cols-2 grid-cols-1 p-5 place-items-center items-center">
